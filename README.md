@@ -15,7 +15,12 @@ Mobile-first Baldur's Gate 3 co-op reference guide and permanent Markdown build 
   - [`memory/astarion-gloom-thief-fighter.md`](./memory/astarion-gloom-thief-fighter.md) — Astarion 5/5/2 Dual Crossbows full reference
   - [`memory/laezel-battlemaster.md`](./memory/laezel-battlemaster.md) — Lae'zel Pure 12 Battle Master full reference
 - `index.html`, `src/main.js`, `src/data.js`, `src/style.css` — Mobile-first interactive guide web app
-- `public/` — Character portraits (`astarion.png` + `public/images/*`), class/subclass badges, `_headers`, `robots.txt`
+- `public/` — Shipped assets:
+  - `favicon.ico`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png` (Astarion face crop)
+  - `images/thumbs/*` — 240px portraits and 96px badges used by the UI
+  - `images/watermark-*.webp` — downscaled, flattened background watermarks
+  - `_headers`, `robots.txt`
+- `source-images/` — Full-size masters (not deployed). Regenerate the variants from here with ImageMagick/cwebp.
 - `scripts/publish.mjs` — Cloudflare Pages build/deploy/check CLI
 - `vite.config.js` — builds to `dist/`
 

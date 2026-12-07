@@ -93,7 +93,7 @@ function applyTheme(charId) {
     root.style.setProperty("--accent-light", "#3c7853");
     root.style.setProperty("--accent-soft", "#ebf5ee");
     if (watermarkEl) {
-      watermarkEl.src = "/astarion.png";
+      watermarkEl.src = "/images/watermark-astarion.webp";
       watermarkEl.style.opacity = "0.08";
     }
     return;
@@ -469,7 +469,7 @@ function renderPartyHub() {
     <div class="hero-card">
       <div class="hero-top">
         <div class="hero-portrait-box">
-          <img class="hero-portrait" src="/images/paladin-badge.png" alt="Party Crest" style="object-fit:contain;padding:6px;" />
+          <img class="hero-portrait" src="/images/thumbs/paladin-badge.webp" alt="Party Crest" style="object-fit:contain;padding:6px;" />
         </div>
         <div class="hero-titles">
           <p class="hero-eyebrow">Baldur's Gate 3 · Co-Op Campaign</p>
