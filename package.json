@@ -5,10 +5,18 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:host": "vite --host",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cf:check": "node scripts/publish.mjs --check",
+    "cf:check:create": "node scripts/publish.mjs --check --create",
+    "publish": "node scripts/publish.mjs"
   },
   "devDependencies": {
-    "vite": "^6.0.0"
+    "vite": "^6.0.0",
+    "wrangler": "4.160.1"
+  },
+  "overrides": {
+    "ws": "8.23.1"
   }
 }
