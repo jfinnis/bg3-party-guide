@@ -173,7 +173,7 @@ function renderTopNav() {
         class="mode-btn ${state.mode === "quick" ? "active" : ""}"
         data-mode="quick"
       >
-        ⚡ Quick Play (Couch)
+        ⚡ Quick Play
       </button>
       <button
         type="button"
@@ -286,7 +286,7 @@ function renderCharacterQuickMode(char) {
   return `
     <section class="section-card" id="sec-30s">
       <div class="section-header">
-        <h2 class="section-title">⚡ 30-Second Couch Cheat Sheet</h2>
+        <h2 class="section-title">⚡ 30-Second Cheat Sheet</h2>
       </div>
       <div class="rule-list">
         ${char.thirtySec
